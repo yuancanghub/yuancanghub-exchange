@@ -1,0 +1,36 @@
+<?php
+// 来源：源仓HUB | https://yuancanghub.com
+/*
+ * @Descripttion: 
+ * @version: 
+ * @Author: GuaPi
+ * @Date: 2021-07-29 10:40:49
+ * @LastEditors: GuaPi
+ * @LastEditTime: 2021-08-09 17:41:14
+ */
+/*
+ * @Descripttion: 
+ * @version: 
+ * @Author: GuaPi
+ * @Date: 2021-07-29 10:40:49
+ * @LastEditors: GuaPi
+ * @LastEditTime: 2021-08-09 17:41:13
+ */
+
+namespace App\Models;
+
+use Illuminate\Database\Eloquent\Model;
+
+class ContractWearPositionRecord extends Model
+{
+    //合约穿仓记录
+
+    protected $table = 'contract_wear_position_record';
+    protected $primaryKey = 'id';
+    protected $guarded = [];
+
+    public function user()
+    {
+        return $this->belongsTo(User::class, 'user_id', 'user_id');
+    }
+}
