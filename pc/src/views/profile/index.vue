@@ -87,7 +87,7 @@
           <div class="panel-box bg-panel shadow-sm w-100">
             <div class="heading d-flex justify-content-between">{{$t('profile.inviteFriends')}}</div>
             <div class="tab-content">
-              <div class="min-height-50">{{$t('profile.dividends',{name:'AMATAK',num:'30%'})}}</div>
+              <div class="min-height-50">{{$t('profile.dividends',{name:'源仓HUB',num:'30%'})}}</div>
               <button type="button" class="bottom-left-btn btn btn-sm btn-primary rounded-pill" @click="$router.push('/profile/invite')">{{$t('profile.sendInvitation')}}</button>
             </div>
           </div>

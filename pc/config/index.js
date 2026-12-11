@@ -18,8 +18,6 @@ module.exports = {
         // 静态资源目录
         assetsSubDirectory: 'static',
 
-        newProductRoot: path.resolve(__dirname, '../dist/newProduct'),
-
         // 代理服务器基础配置 可在 process.env 中修改
         proxyTable: {
             '/api': {
@@ -70,8 +68,6 @@ module.exports = {
 
         // bundle的生成地址
         assetsRoot: path.resolve(__dirname, '../dist'),
-
-        newProductRoot: path.resolve(__dirname, '../dist/newProduct'),
 
         // bundle生成的文件
         index: path.resolve(__dirname, '../dist/index.html'),

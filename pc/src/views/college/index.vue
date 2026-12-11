@@ -11,8 +11,8 @@
                             <li class="d-flex align-items-start my-3">
                                 <div class="num text-light">1</div>
                                 <div>
-                                    <div class="label h5">{{$t('college.register')}} AMATAK</div>
-                                    <div class="txt">{{$t('college.visit',{name:'AMATAK'})}}</div>
+                                    <div class="label h5">{{$t('college.register')}} 源仓HUB</div>
+                                    <div class="txt">{{$t('college.visit',{name:'源仓HUB'})}}</div>
                                 </div>
                             </li>
                             <li class="d-flex align-items-start my-3">

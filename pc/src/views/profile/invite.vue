@@ -5,13 +5,13 @@
     <div class="container">
       <div class="w-100 d-flex align-items-center mb-3 mt-4">
         <div class="h3 mr-1">{{$t('profile.invitationReward')}}</div>
-        <div class="border rounded-sm px-1 text-tips">{{$t('profile.dividends',{name:'AMATAK',num:'30%'})}}。</div>
+        <div class="border rounded-sm px-1 text-tips">{{$t('profile.dividends',{name:'源仓HUB',num:'30%'})}}。</div>
       </div>
       <div class="row">
         <div class="col-12 mb-4">
           <div class="panel-box">
             <div class="heading d-flex justify-content-between aligin-items-center">
-              <div>{{$t('profile.joinThePlan',{name:'AMATAK'})}}</div>
+              <div>{{$t('profile.joinThePlan',{name:'源仓HUB'})}}</div>
               <div class="blue">
                 <i class="el-icon-coin"></i>
                 {{$t('profile.checkMyDividend')}}
@@ -148,9 +148,9 @@
                     </li>
                   </ul>
                 </li>
-                <li class="my-2">4. AMATAK{{$t('profile.atAnyTime',{name:'AMATAK'})}}</li>
-                <li class="my-2">5. AMATAK{{$t('profile.reservedRights')}}。</li>
-                <li class="my-2">6. AMATAK{{$t('profile.canDecide',{name:'AMATAK',link:'www.bpvioode.cn'})}}.</li>
+                <li class="my-2">4. 源仓HUB{{$t('profile.atAnyTime',{name:'源仓HUB'})}}</li>
+                <li class="my-2">5. 源仓HUB{{$t('profile.reservedRights')}}。</li>
+                <li class="my-2">6. 源仓HUB{{$t('profile.canDecide',{name:'源仓HUB',link:'yuancanghub.com'})}}.</li>
               </ul>
             </div>
           </div>

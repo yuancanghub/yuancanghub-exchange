@@ -46,7 +46,7 @@ const Login = {
     protocol1_5:` and I am at least 18 years of age`,
 
     protocol2:`I attest that I am not a citizen or a tax resident of the United States of America or Canada.`,
-    protocol3:`I agree to receive marketing and promotional information from www.virgox.com via the email provided in this form.`,
+    protocol3:`I agree to receive account notifications via the email provided in this form.`,
     alreadyAccount:`Already have an account?`,
     loginBtn:`Login`,
 
@@ -66,7 +66,7 @@ const Login = {
     noEmail:"If you haven't received the email, please try the following checks:",
     noEmail_1:"Please make sure the email address you entered was correct.",
     noEmail_2:"Please check your Spam or Junk mail folders.",
-    noEmail_3:'Please add VirgoX address to your email address whitelist. ',
+    noEmail_3:'Please add 源仓HUB address to your email address whitelist. ',
     noEmail_4:' Learn more',
     noEmail_5:'Please make sure your email is connected to the stable internet.',
 

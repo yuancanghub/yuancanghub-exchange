@@ -20,7 +20,7 @@ const transfer = {
     time:`Time`,
     status:`Status`,
     success:`Success`,
-    blog:'VirgoX Academy',
+    blog:'源仓HUB Academy',
     slogan:'Grow Your Crypto Here',
     article_blank:'No content, stay tuned!'
 }

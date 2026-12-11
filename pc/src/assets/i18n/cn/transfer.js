@@ -20,7 +20,7 @@ const transfer = {
     time:`时间`,
     status:`状态`,
     success:`划转成功`,
-    blog:'V网学院',
+    blog:'源仓HUB学院',
     slogan:'洞察全局 尽享资讯',
     article_blank:'暂无内容，敬请期待！'
 }

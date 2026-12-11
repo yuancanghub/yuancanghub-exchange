@@ -3,7 +3,7 @@ export default{
     perpetual:'Constracts Historical Data',
     daily_perpetual:'PERP Swap Insurance Fund Balance',
     daily_foreign:'Fx Contract Insurance Fund Balance',
-    daily_tips:'VirgoX uses an Insurance Fund to avoid Auto-Deleveraging in traders’ positions. The fund is used to cover the losses of unfilled liquidation ',
+    daily_tips:'源仓HUB uses an Insurance Fund to avoid Auto-Deleveraging in traders’ positions. The fund is used to cover the losses of unfilled liquidation ',
     daily_tips1:'orders before they are taken over by the auto-deleveraging system.',
     daily_tips2:'The Insurance Fund grows from liquidations that were able to be executed in the market at a price better than the bankruptcy price of that position. You can view the current and historical balances of the Insurance Fund below.',
     date:'Date',

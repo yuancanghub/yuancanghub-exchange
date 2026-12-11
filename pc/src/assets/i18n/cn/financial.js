@@ -1,6 +1,6 @@
 /* 来源：源仓HUB | https://yuancanghub.com */
 const financial = {
-    vInancial:`V网理财`,
+    vInancial:`源仓HUB理财`,
     assetsCount:`收益稳 省心选`,
     account:`理财账户`,
     instruction:`增益说明`,
@@ -17,26 +17,26 @@ const financial = {
     subscribe: `申购`,
     subscribeDec:`您可以从多种数字货币存币产品中进行选择，目前开放BTC、USDT定期理财。`,
     hold:`持有`,
-    holdDec:`V网理财帮助您最大化收益。仅需持有数字货币，并申购理财产品，便可获得利息，增长财富。`,
+    holdDec:`源仓HUB理财帮助您最大化收益。仅需持有数字货币，并申购理财产品，便可获得利息，增长财富。`,
     earn:`获息`,
     earnDec:`利息将会在赎回日自动发放（“币定赢”产品）。`,
     FAQ:`常见问题`,
     FAQTitle1:`1. 什么是币定赢产品？`,
     FAQContent1:`决心持有您的数字货币？现在您可以同时获得收益！币定赢产品在锁定期内拥有保证最低收益，同时，根据不同的产品条款，当虚拟币市场波动时，您可能享有潜在的额外收益。`,
-    FAQTitle2:`2. 在我申购V网理财产品时会发生什么？`,
-    FAQContent2:`申购时，VirgoX会将申购所需的金额从您的现货账户中扣除。申购后便将获得V网理财资产，申购金额及奖励将体现在您的理财账户中。根据不同的产品，利息将按照其条款进行相应计算。`,
-    FAQTitle3:`3. 在V网理财理财产品赎回日会发生什么？`,
+    FAQTitle2:`2. 在我申购源仓HUB理财产品时会发生什么？`,
+    FAQContent2:`申购时，源仓HUB会将申购所需的金额从您的现货账户中扣除。申购后便将获得源仓HUB理财资产，申购金额及奖励将体现在您的理财账户中。根据不同的产品，利息将按照其条款进行相应计算。`,
+    FAQTitle3:`3. 在源仓HUB理财理财产品赎回日会发生什么？`,
     FAQContent3:`赎回日，申购的本金和利息都会自动发放到您的现货账户。`,
-    FAQTitle4:`4. 当我申购了V网理财产品，我何时可以赎回？`,
+    FAQTitle4:`4. 当我申购了源仓HUB理财产品，我何时可以赎回？`,
     FAQContent4:`关于币定赢产品，申购成功后，于锁定期不可中途赎回。`,
-    FAQTitle5:`5. V网理财产品发放利息的频率是多久？`,
+    FAQTitle5:`5. 源仓HUB理财产品发放利息的频率是多久？`,
     FAQContent5:`关于币定赢产品，利息将于产品赎回日一次性发放于您的账户中。`,
     
     log:`请先注册并登录以进行此操作。`,
     
     
-    FAQTitle6:`6. VirgoX平台之后还会增加哪些币种的借贷产品吗？`,
-    FAQContent6:`V网理财会根据需求与质量，持续评估在其平台上可支持借贷的新币种。`,
+    FAQTitle6:`6. 源仓HUB平台之后还会增加哪些币种的借贷产品吗？`,
+    FAQContent6:`源仓HUB理财会根据需求与质量，持续评估在其平台上可支持借贷的新币种。`,
 
     subscription:` 申购`,
     asset:`资产`,
@@ -75,7 +75,7 @@ const financial = {
     subscribed:`已申购`,
     remainingTotal:`剩余可申购总量`,
     details:`详情`,
-    features:`V网理财特点`,
+    features:`源仓HUB理财特点`,
     featuresDec:`能攻善守，笑对波动。创新理财，多向增益。周期更短，高灵活性。`,
 
     maximumTips:`您输入的申购数量大于剩余申购总量`,

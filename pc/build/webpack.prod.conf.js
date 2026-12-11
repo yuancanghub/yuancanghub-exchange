@@ -140,13 +140,6 @@ const webpackConfig = merge(baseWebpackConfig, {
             to: config.build.assetsSubDirectory,
             ignore: ['.*', '**/.*', '**/.*/**']
         }]),
-
-
-        new CopyWebpackPlugin([{
-            from: path.resolve(__dirname, '../static/newProduct'),
-            to: config.build.newProductRoot,
-            ignore: ['.*', '**/.*', '**/.*/**']
-        }]),
     ],
 })
 

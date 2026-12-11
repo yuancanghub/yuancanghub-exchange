@@ -14,10 +14,9 @@
         }
     </style>
     <script>
-        //H5移动版自适应跳转js
         if (localStorage.appConfig) {
             var config = JSON.parse(localStorage.appConfig);
-            if (config.name && config.name.indexOf("博安") !== -1) {
+            if (config.name !== "源仓HUB") {
                 config.name = "源仓HUB";
                 ["head_logo", "foot_logo", "login_logo", "titles_logo"].forEach(function (key) {
                     config[key] = "http://localhost:8000/storage/images/yuancang-hub-logo.png";

@@ -1,8 +1,8 @@
 /* 来源：源仓HUB | https://yuancanghub.com */
 const invite = {
     invite:`好友邀请`,
-    receive:`邀请好友使用VirgoX，获得好友未来交易手续费的30%作为分红奖励。`,
-    join:`加入VirgoX用户邀请分红计划。`,
+    receive:`邀请好友使用源仓HUB，获得好友未来交易手续费的30%作为分红奖励。`,
+    join:`加入源仓HUB用户邀请分红计划。`,
     view:`查看我的分红`,
     viewDetails:`查看详情`,
     step1:`第一步：分享链接`,

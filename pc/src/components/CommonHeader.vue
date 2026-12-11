@@ -6,7 +6,7 @@
                 <img :src="appConfig.head_logo" alt="logo" />
                 <!-- <img src="../assets/img/logo-light.png" alt="logo" /> -->
                 <!-- <span class="logo-text">
-                AMATAK
+                源仓HUB
         </span>-->
             </a>
             <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#headerMenu" aria-controls="headerMenu" aria-expanded="false" aria-label="Toggle navigation">
@@ -44,10 +44,6 @@
                         <router-link class="nav-link" :to="purchase.url">{{purchase.label}}</router-link>
                     </li> -->
                     <!-- <li class="nav-item">
-                    <a href="/newProduct" class="nav-link" target="_blank">{{$t('common.newzone')}}</a>
-                </li>
-
-                <li class="nav-item">
                     <router-link class="nav-link" :to="application.url">{{ application.label }}</router-link>
           </li>-->
                     <li class="nav-item">
@@ -160,9 +156,6 @@
                     </template>
                 </ul>
             </div>
-            <!-- <a href="http://b.qiyeim.com:98/kefu.html?username=admin">
-                <img class="kefu" src="../assets/img/logo-light.png" alt="">
-            </a> -->
         </nav>
     </header>
 </template>
